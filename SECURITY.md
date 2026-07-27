@@ -30,3 +30,13 @@ within 72 hours.
 ```bash
 node scripts/ci-verify.js   # checks SHA-256 integrity, link safety, and payload safety
 ```
+
+## Maintenance status
+
+Last reviewed: **2026-07-27**.
+
+This repository is public and low-traffic by design. GitHub disables *scheduled* workflows
+after 60 days without repository activity, so a dormant public repo can quietly lose its
+security scanning without anyone being told twice. The scheduled scans here
+(`security`, `scorecard`, `integrity`) are deliberately kept armed; if you see them in a
+`disabled_inactivity` state, re-enable them rather than assuming the silence means clean.
