@@ -4,6 +4,14 @@
   "updated_at": null,
   "skills": [
     {
+      "name": "Publish an A2A Agent Card",
+      "slug": "a2a-agent-card",
+      "type": "agent-skill",
+      "description": "The Agent Card tells other agents who you are, which skills you offer and how to reach you.",
+      "url": "https://aipush.app/.well-known/agent-skills/a2a-agent-card/SKILL.md",
+      "sha256": "eebdd93b372c6fbcd43fe0cd4116d72d39ab98064bf289996275be3ad80e18ac"
+    },
+    {
       "name": "Publish ACP commerce discovery",
       "slug": "acp",
       "type": "agent-skill",
@@ -28,12 +36,28 @@
       "sha256": "d35343707f18e8397819313519c02ba10cb141b94451a71fdf2776b3932bf0d1"
     },
     {
+      "name": "Serve AI crawlers the same homepage",
+      "slug": "ai-ua-parity",
+      "type": "agent-skill",
+      "description": "A CDN or WAF rule can block or challenge AI crawler user-agents while ordinary visitors get the page.",
+      "url": "https://aipush.app/.well-known/agent-skills/ai-ua-parity/SKILL.md",
+      "sha256": "c069e6e8bfc481e41bd899ce4162dd0763d75767b0a22746de30de59f4e9d8a5"
+    },
+    {
       "name": "Structure content as answer units",
       "slug": "answer-units",
       "type": "agent-skill",
       "description": "Question-style headings followed by concise, direct answers are the format AI engines quote most. Walls of prose are harder to extract and cite.",
       "url": "https://aipush.app/.well-known/agent-skills/answer-units/SKILL.md",
       "sha256": "6f3b6e366e9e95d950e591b91f68b18ec6d7803001896a2e5e3fda924b316450"
+    },
+    {
+      "name": "Declare the AP2 extension on your Agent Card",
+      "slug": "ap2",
+      "type": "agent-skill",
+      "description": "AP2 (Agent Payments Protocol) lets agents pay your store with verifiable user authorization.",
+      "url": "https://aipush.app/.well-known/agent-skills/ap2/SKILL.md",
+      "sha256": "f0ace65e97fcbd02e362af1eef4b0a3ae5bcc7086df6558a9bb25ead24ebcc2d"
     },
     {
       "name": "Publish an API catalog (RFC 9727)",
@@ -44,12 +68,36 @@
       "sha256": "fecc4f3b2e5358b7ae3ca29195cc5285e5d03d0e9f03e9db11f3b541c06f7d47"
     },
     {
+      "name": "Publish an ARD AI catalog manifest",
+      "slug": "ard",
+      "type": "agent-skill",
+      "description": "An ARD (Agent Resource Discovery) manifest is one JSON file that lists the agents, MCP servers and APIs your site offers.",
+      "url": "https://aipush.app/.well-known/agent-skills/ard/SKILL.md",
+      "sha256": "409cb2d24a20cd355c4bded013c955041e6a2d71cecb9a80632a6b91c5bc9287"
+    },
+    {
+      "name": "Publish auth.md",
+      "slug": "auth-md",
+      "type": "agent-skill",
+      "description": "auth.md gives agents a readable description of how to authenticate with your service.",
+      "url": "https://aipush.app/.well-known/agent-skills/auth-md/SKILL.md",
+      "sha256": "053031f51d6f0a9dc1c64ba9a85420220093bca769629de179ec5ecf0a45fa66"
+    },
+    {
       "name": "Declare an absolute canonical URL",
       "slug": "canonical",
       "type": "agent-skill",
       "description": "Canonical URLs consolidate duplicate/variant URLs so engines index and cite the single correct version — avoiding split signals and wrong citations.",
       "url": "https://aipush.app/.well-known/agent-skills/canonical/SKILL.md",
       "sha256": "1f881fe567b9220bc2fdfd6b6662175a2131f31ceea1e0448cefda47facdd169"
+    },
+    {
+      "name": "Know whether a CAPTCHA blocks agents",
+      "slug": "captcha-gate",
+      "type": "agent-skill",
+      "description": "CAPTCHA and challenge scripts on public pages stop most AI agents from reading content or signing up.",
+      "url": "https://aipush.app/.well-known/agent-skills/captcha-gate/SKILL.md",
+      "sha256": "655a614272f5ef204bcc6eccf70f19d0a5af726f37394b5a0a347520ab89ff4e"
     },
     {
       "name": "Declare AI usage with Content Signals",
@@ -60,12 +108,28 @@
       "sha256": "c2b2d5272d08d7deb0475b324840af915d1d0a336bd258d45de171b107612f68"
     },
     {
+      "name": "Advertise agents in DNS with DNSSEC (DNS-AID)",
+      "slug": "dns-aid",
+      "type": "agent-skill",
+      "description": "DNS-AID publishes agent entry points as DNS records under the agents label, so they can be found before any HTTP request.",
+      "url": "https://aipush.app/.well-known/agent-skills/dns-aid/SKILL.md",
+      "sha256": "cc1042a7f2b173f3e944e2fe8ec5d36ca5bd4db8f9c37cf3ea766fcfc3b2ff23"
+    },
+    {
       "name": "Mark up FAQs with FAQPage schema",
       "slug": "faq-schema",
       "type": "agent-skill",
       "description": "FAQPage structured data is a strong, directly-citable answer-unit format — AI engines quote question/answer pairs verbatim.",
       "url": "https://aipush.app/.well-known/agent-skills/faq-schema/SKILL.md",
-      "sha256": "2c17967debd93784b2402f75272e5342b6099b61ef1503401b7e3765dab4d1ef"
+      "sha256": "f2b347eeae9b3e6780463afe674d22078164fb62a3a2c830541f3d9c21c4c41a"
+    },
+    {
+      "name": "Publish machine-readable dates",
+      "slug": "freshness-dates",
+      "type": "agent-skill",
+      "description": "Answer engines prefer current sources. A machine-readable publish or modified date lets them judge how fresh your page is.",
+      "url": "https://aipush.app/.well-known/agent-skills/freshness-dates/SKILL.md",
+      "sha256": "2228ea0af5775c8e9919ccc4c03b2a8fe1bc3face1a60e7386efd525b847a75a"
     },
     {
       "name": "Use exactly one clear H1",
@@ -74,6 +138,14 @@
       "description": "A single descriptive <h1> tells crawlers and answer engines the page's primary topic. Zero or multiple H1s create ambiguity about what the page is about.",
       "url": "https://aipush.app/.well-known/agent-skills/h1-structure/SKILL.md",
       "sha256": "60102b8bd398b884d2cbf074bedaa6e09a0f3fca156ac42abfdeb8b2e561fc30"
+    },
+    {
+      "name": "Remove hidden text aimed at AI agents",
+      "slug": "hidden-text-injection",
+      "type": "agent-skill",
+      "description": "Zero-width characters, bidi overrides and hidden blocks that address AI assistants are a prompt-injection vector. They erode trust in your page and can get it ignored or flagged.",
+      "url": "https://aipush.app/.well-known/agent-skills/hidden-text-injection/SKILL.md",
+      "sha256": "6d3df92705c3e5755f72dc891652776d5f3431a4ef56028726b3e5963dd4def0"
     },
     {
       "name": "Add JSON-LD structured data",
@@ -92,12 +164,36 @@
       "sha256": "323cb4d0e762db8e12e03f82856d6b08492ffbbdf4c4debe9435b74ee1bb473c"
     },
     {
+      "name": "Publish llms-full.txt",
+      "slug": "llms-full-txt",
+      "type": "agent-skill",
+      "description": "llms-full.txt is the companion file that carries the full Markdown text of the pages listed in llms.txt.",
+      "url": "https://aipush.app/.well-known/agent-skills/llms-full-txt/SKILL.md",
+      "sha256": "ad9bbbb4762bc3dd81d1ddc501e00f37005ededfbb4524aaabb297973ac4a7e4"
+    },
+    {
+      "name": "Publish a valid llms.txt",
+      "slug": "llms-txt",
+      "type": "agent-skill",
+      "description": "llms.txt is a Markdown file at the site root that gives language models a curated map of the pages worth reading.",
+      "url": "https://aipush.app/.well-known/agent-skills/llms-txt/SKILL.md",
+      "sha256": "fa220821ce030e8f9b6662409d3598d542f98422582041732bb6e82ad280835e"
+    },
+    {
       "name": "Serve Markdown to agents on request",
       "slug": "markdown-negotiation",
       "type": "agent-skill",
       "description": "Agents parse Markdown far more reliably than HTML, with fewer tokens and fewer extraction errors. Content-negotiating Markdown gives agents a clean read while browsers still get HTML.",
       "url": "https://aipush.app/.well-known/agent-skills/markdown-negotiation/SKILL.md",
       "sha256": "c89867453814cabbdb63111a8e9ff527274661d838bba0932c8be684b38761eb"
+    },
+    {
+      "name": "Serve a Markdown twin of your pages",
+      "slug": "markdown-twin",
+      "type": "agent-skill",
+      "description": "A Markdown twin gives agents a clean, token-cheap copy of a page without HTML boilerplate.",
+      "url": "https://aipush.app/.well-known/agent-skills/markdown-twin/SKILL.md",
+      "sha256": "a4d1999057244d667dffd3403ed42dd957ca5b98d6c99810bb4afca16bd6f43d"
     },
     {
       "name": "Publish an MCP Server Card",
@@ -129,7 +225,7 @@
       "type": "agent-skill",
       "description": "Discovery metadata lets agents learn programmatically how to authenticate with your protected APIs — endpoints, supported grants, and key material — without hardcoding.",
       "url": "https://aipush.app/.well-known/agent-skills/oauth-discovery/SKILL.md",
-      "sha256": "ff1fe69fd01e1693a1fd3710cacbdf121418c7bb704c59259e672690c638e369"
+      "sha256": "2b924f6ea07e9af294e736faf0f70c01d52dd8eeb18070ca0a27c2f00822afc2"
     },
     {
       "name": "Publish OAuth Protected Resource Metadata",
@@ -137,7 +233,15 @@
       "type": "agent-skill",
       "description": "RFC 9728 metadata tells agents which authorization servers can issue tokens for your resource and which scopes exist — so they can obtain the right access token.",
       "url": "https://aipush.app/.well-known/agent-skills/oauth-protected-resource/SKILL.md",
-      "sha256": "d848a9740ee5090fc61dc72bb30fb852816b7d715f9ccc143292777d996c16e4"
+      "sha256": "0a41aa4f115e3635c1e733c3eeee1e3a72e54fbc3a6a1ed72264c6041a866f4b"
+    },
+    {
+      "name": "Publish an OpenAPI document",
+      "slug": "openapi",
+      "type": "agent-skill",
+      "description": "An OpenAPI description lets agents discover and call your API operations without guessing.",
+      "url": "https://aipush.app/.well-known/agent-skills/openapi/SKILL.md",
+      "sha256": "536a12c49f295f2805b9d0944bc82f45937bbab138c5c0bd05630f61f8e50bfa"
     },
     {
       "name": "Add Open Graph tags",
@@ -148,6 +252,22 @@
       "sha256": "7c7d676d013178b95e3b0a7f9b477908ca6338fb87b7ac0bd5d56179864d3327"
     },
     {
+      "name": "Declare your Organization entity in JSON-LD",
+      "slug": "org-entity",
+      "type": "agent-skill",
+      "description": "A named Organization entity with a URL or sameAs links tells answer engines who is behind the site and lets them connect it to other profiles.",
+      "url": "https://aipush.app/.well-known/agent-skills/org-entity/SKILL.md",
+      "sha256": "6464ce5bc1e59deb1669a84526cda4fef3d3b8e09ea383060a2966cf2c0228bd"
+    },
+    {
+      "name": "Publish a Personal Agent Protocol manifest",
+      "slug": "personal-agent-protocol",
+      "type": "agent-skill",
+      "description": "The manifest lets personal agents discover how to act on behalf of a user with your organization.",
+      "url": "https://aipush.app/.well-known/agent-skills/personal-agent-protocol/SKILL.md",
+      "sha256": "6efe072bd85d905df4ad7c71c9f98093c41277ffea16dc5b9e2014bcb68de8d5"
+    },
+    {
       "name": "Publish a valid robots.txt",
       "slug": "robots-txt",
       "type": "agent-skill",
@@ -156,12 +276,28 @@
       "sha256": "a58d80fbb565ca410cc7eeafc528b4321030b725d5965f04d3c4bd2359b78928"
     },
     {
+      "name": "Publish security.txt",
+      "slug": "security-txt",
+      "type": "agent-skill",
+      "description": "security.txt tells researchers and agents where to report vulnerabilities.",
+      "url": "https://aipush.app/.well-known/agent-skills/security-txt/SKILL.md",
+      "sha256": "4f37c4aae09a2dd0409d805935b5d3098e93f0e7900b84a0a7e3ce6ffaf4bd59"
+    },
+    {
       "name": "Publish and reference a sitemap.xml",
       "slug": "sitemap",
       "type": "agent-skill",
       "description": "A sitemap tells crawlers and agents which URLs are canonical and worth indexing, with freshness signals. It improves coverage and how quickly new content is discovered.",
       "url": "https://aipush.app/.well-known/agent-skills/sitemap/SKILL.md",
       "sha256": "897286aac5c61699972769c803de8930edef1b6849aeaffe064a9f8d5b387e55"
+    },
+    {
+      "name": "Serve real content in the initial HTML",
+      "slug": "ssr-content",
+      "type": "agent-skill",
+      "description": "Many AI crawlers and agents do not run JavaScript. A page that renders its text client-side looks empty to them.",
+      "url": "https://aipush.app/.well-known/agent-skills/ssr-content/SKILL.md",
+      "sha256": "d637b3c1825b930967164d5593b97547b1ade70f8638e77fb43edac2c7576760"
     },
     {
       "name": "Enable Universal Commerce Protocol",
@@ -193,7 +329,7 @@
       "type": "agent-skill",
       "description": "WebMCP lets in-browser AI agents call your site's key actions as typed tools — turning a page into an agent-operable surface.",
       "url": "https://aipush.app/.well-known/agent-skills/webmcp/SKILL.md",
-      "sha256": "25f038dbfbdf781af34e66c5e7c0de51d8d18d180474d69f1775fc9f47c7fc72"
+      "sha256": "ce28cbfdba098a0bdeb2a24be82b300e21ba6d63e2758ad1d4e22584f6adc8cd"
     },
     {
       "name": "Support x402 agent payments",
@@ -201,7 +337,7 @@
       "type": "agent-skill",
       "description": "x402 lets AI agents pay for access to protected routes automatically over HTTP 402 — enabling pay-per-use APIs and content for autonomous agents.",
       "url": "https://aipush.app/.well-known/agent-skills/x402/SKILL.md",
-      "sha256": "9b8e20928f250b550ace5d70654bcaf867c51050f76272a90bf0e92c77494720"
+      "sha256": "83653af93b609a59df5cdc829fe56ccd78999e5915ca8ab149749d7b4eb978bd"
     }
   ]
 }

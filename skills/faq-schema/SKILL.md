@@ -10,7 +10,7 @@ FAQPage structured data is a strong, directly-citable answer-unit format — AI 
 
 ## How to detect
 
-Check JSON-LD blocks for `"@type": "FAQPage"`.
+Check JSON-LD blocks for `"@type": "FAQPage"` on the homepage and on the FAQ page: a same-origin URL whose last path segment is `faq`, `faqs` or `frequently-asked-questions`, linked from the homepage or listed in the sitemap.
 
 ## How to implement
 

@@ -10,9 +10,11 @@ RFC 9728 metadata tells agents which authorization servers can issue tokens for 
 
 ## How to detect
 
-Request `https://YOURDOMAIN/.well-known/oauth-protected-resource` (HTTP 200, valid JSON).
+Request `https://YOURDOMAIN/.well-known/oauth-protected-resource` (HTTP 200, valid JSON). AIPUSH scores this check only when the site declares the capability; otherwise it reports not applicable.
 
 ## How to implement
+
+Only if your APIs accept OAuth access tokens: publish protected resource metadata. Do not publish it for a site without OAuth.
 
 Serve `/.well-known/oauth-protected-resource`:
 

@@ -10,11 +10,13 @@ Discovery metadata lets agents learn programmatically how to authenticate with y
 
 ## How to detect
 
-Request `/.well-known/openid-configuration` (OIDC) or `/.well-known/oauth-authorization-server` (OAuth 2.0).
+Request `/.well-known/openid-configuration` (OIDC) or `/.well-known/oauth-authorization-server` (OAuth 2.0). AIPUSH scores this check only when the site declares the capability; otherwise it reports not applicable.
 
 ## How to implement
 
-If you have protected APIs, publish discovery metadata:
+Only if your site uses OAuth 2.0 or OpenID Connect: publish discovery metadata on the origin that issues the tokens. Do not publish it for a site without OAuth.
+
+Example:
 
 ```json
 {

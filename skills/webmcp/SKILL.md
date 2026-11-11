@@ -10,9 +10,11 @@ WebMCP lets in-browser AI agents call your site's key actions as typed tools —
 
 ## How to detect
 
-Check whether the page calls `navigator.modelContext.provideContext(...)` at load.
+Check whether the page calls `navigator.modelContext.provideContext(...)` at load. AIPUSH scores this check only when the site declares the capability; otherwise it reports not applicable.
 
 ## How to implement
+
+Only if a page has an action an in-browser agent should call (search, booking, checkout): declare it with toolname and tooldescription on the form, or with navigator.modelContext.provideContext(). A site without such tools is not applicable and loses nothing.
 
 Register tools on page load:
 
