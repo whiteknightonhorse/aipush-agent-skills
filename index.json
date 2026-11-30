@@ -41,7 +41,7 @@
       "type": "agent-skill",
       "description": "A CDN or WAF rule can block or challenge AI crawler user-agents while ordinary visitors get the page.",
       "url": "https://aipush.app/.well-known/agent-skills/ai-ua-parity/SKILL.md",
-      "sha256": "c069e6e8bfc481e41bd899ce4162dd0763d75767b0a22746de30de59f4e9d8a5"
+      "sha256": "16a848086ad1353bf6f14b2ed27049df29a3b097e98db050a994b2408492fec8"
     },
     {
       "name": "Structure content as answer units",
