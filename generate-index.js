@@ -6,6 +6,7 @@
 const fs = require("node:fs");
 const path = require("node:path");
 const crypto = require("node:crypto");
+const { execFileSync } = require("node:child_process");
 
 const ROOT = __dirname;
 const SKILLS_DIR = path.join(ROOT, "skills");
@@ -54,10 +55,36 @@ for (const slug of slugs) {
   });
 }
 
+// Date of the last commit that touched skills/; without git, the date already in index.json.
+function updatedAt() {
+  if (process.env.AEO_INDEX_DATE) return process.env.AEO_INDEX_DATE;
+  try {
+    const date = execFileSync("git", ["log", "-1", "--format=%cI", "--", "skills"], {
+      cwd: ROOT,
+      encoding: "utf8",
+      stdio: ["ignore", "pipe", "ignore"],
+    }).trim();
+    if (date) return date;
+  } catch {
+    // no git here: fall through to the existing file
+  }
+  try {
+    return JSON.parse(fs.readFileSync(path.join(ROOT, "index.json"), "utf8")).updated_at;
+  } catch {
+    return null;
+  }
+}
+
+const updated_at = updatedAt();
+if (!updated_at) {
+  console.error("No date for updated_at: set AEO_INDEX_DATE or run inside the git repository.");
+  process.exit(1);
+}
+
 const index = {
   $schema: "https://agentskills.io/schemas/index-v0.2.0.json",
   generator: "aipush-agent-skills",
-  updated_at: process.env.AEO_INDEX_DATE || null,
+  updated_at,
   skills,
 };
 
